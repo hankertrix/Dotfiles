@@ -13,6 +13,7 @@ btrfs-progs
 caligula
 cava
 chezmoi
+cjson
 cliphist
 darkman
 discord
@@ -44,14 +45,17 @@ jq
 kid3
 kitty
 libguestfs
+libmicrohttpd
 libnotify
 libreoffice-fresh
+librist
 linux
 linux-firmware
 lvm2
 ly
 man-db
 mate-polkit
+mbedtls3
 mediainfo
 mpd
 mpv
@@ -100,7 +104,6 @@ rsync
 ruff
 rustup
 satty
-simdutf
 slurp
 smartmontools
 spek
