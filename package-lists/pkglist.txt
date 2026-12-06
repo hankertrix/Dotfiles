@@ -13,7 +13,6 @@ btrfs-progs
 caligula
 cava
 chezmoi
-cjson
 cliphist
 darkman
 discord
@@ -45,17 +44,14 @@ jq
 kid3
 kitty
 libguestfs
-libmicrohttpd
 libnotify
 libreoffice-fresh
-librist
 linux
 linux-firmware
 lvm2
 ly
 man-db
 mate-polkit
-mbedtls3
 mediainfo
 mpd
 mpv
@@ -88,6 +84,7 @@ poppler-glib
 prismlauncher
 prusa-slicer
 python
+python-lark-parser
 python-pywalfox
 qbittorrent
 qemu-desktop
