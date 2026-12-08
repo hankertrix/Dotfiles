@@ -15,6 +15,7 @@ cava
 chezmoi
 cliphist
 darkman
+deno
 discord
 dmidecode
 dnscrypt-proxy
@@ -84,7 +85,6 @@ poppler-glib
 prismlauncher
 prusa-slicer
 python
-python-lark-parser
 python-pywalfox
 qbittorrent
 qemu-desktop
